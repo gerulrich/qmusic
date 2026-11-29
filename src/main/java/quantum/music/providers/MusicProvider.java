@@ -2,7 +2,7 @@ package quantum.music.providers;
 
 import io.smallrye.mutiny.Multi;
 import io.smallrye.mutiny.Uni;
-import io.vertx.mutiny.core.buffer.Buffer;
+import io.vertx.core.buffer.Buffer;
 import quantum.music.domain.providers.*;
 import quantum.music.domain.PagedResponse;
 

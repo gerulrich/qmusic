@@ -15,7 +15,7 @@ import quantum.music.domain.local.QTrack;
 import quantum.music.domain.providers.*;
 import quantum.music.repository.AlbumRepository;
 
-import io.vertx.mutiny.core.buffer.Buffer;
+import io.vertx.core.buffer.Buffer;
 
 import io.vertx.mutiny.core.Vertx;
 

@@ -1,7 +1,7 @@
 package quantum.music.providers.tdl.stream;
 
 import io.smallrye.mutiny.Multi;
-import io.vertx.mutiny.core.buffer.Buffer;
+import io.vertx.core.buffer.Buffer;
 
 /// Supplies audio data as a reactive stream of buffers.
 public interface FileStreamer {
