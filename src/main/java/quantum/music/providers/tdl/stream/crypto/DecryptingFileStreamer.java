@@ -1,7 +1,7 @@
 package quantum.music.providers.tdl.stream.crypto;
 
 import io.smallrye.mutiny.Multi;
-import io.vertx.mutiny.core.buffer.Buffer;
+import io.vertx.core.buffer.Buffer;
 import quantum.music.providers.tdl.stream.FileStreamer;
 
 import javax.crypto.Cipher;

@@ -3,7 +3,7 @@ package quantum.music.providers.tdl.stream.http;
 import io.smallrye.mutiny.Multi;
 import io.vertx.core.http.HttpMethod;
 import io.vertx.core.http.RequestOptions;
-import io.vertx.mutiny.core.buffer.Buffer;
+import io.vertx.core.buffer.Buffer;
 import io.vertx.mutiny.core.http.HttpClient;
 import quantum.music.providers.tdl.stream.FileStreamer;
 
